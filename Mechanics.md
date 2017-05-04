@@ -1,0 +1,2 @@
+# Mechanics 
+This project was modeled after jjRobot's iBoardBot, and it uses everything except for the Arduino Leonardo, the brain shield, and the code. This project was created by buying their parts and following the assembly guide for everything except for anything to do with the Arduino. Instead, an Arduino uno was used accompanied with two stepstick A4988 stepper motor drivers, and a 9V power supply powers and operates the whole project.
