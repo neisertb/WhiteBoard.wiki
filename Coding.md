@@ -1,7 +1,7 @@
 # Basics
 This project is a finite state machine with a few necessary supplementary functions. One supplementary function activates the marker on the whiteboard by adjusting the marker servo and another deactivates the marker. Another function erase the whole board by adjusting the eraser servo to touch the whiteboard while the steppers sweep the whole board. There is one function that controls for each stepper motor that controls the linear guides in the x and y direction. With those functions, a finite state machine was created that waits for a string, processes the string, writes the string, then waits to for a signal to erase, and then proceeds to erase and then go back to the waiting state. Currently, this design does not allow for user input, so the waiting for string state just has a delay and a hard coded string, and the signal for the wait to erase is just a delay. Since it is hard coded, the error state is unused, and therefor commented out.
 
-#Writing the Letters
+# Writing the Letters
 The letter function in the code was by far the beef of the code. It takes any lower cased letter in a switch statement, and for each letter, there is a set of commands to operate each stepper and servo to accurately represent the letter on the board using the very useful supplementary functions. The size of each letter had a fixed width and height saved as a global variable which could be altered. There were a couple issues, such as diagonal and curved drawings caused a lot of vibrations running at the quick speed which is desired for writing strings quickly, so diagonal lines were used when absolutely necessary and curves were not used.
 
 # Writing the Strings
